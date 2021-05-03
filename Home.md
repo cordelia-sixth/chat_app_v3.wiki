@@ -16,6 +16,12 @@ $ rails g controller rooms index show
 * show: ルームを表示
 * routes.rbを編集
 
+# メッセージを送信
+Ajaxで送信していく
+
+message controllerを作成
+
+
 ```
 Rails.application.routes.draw do
   resources :users, only: [] do
