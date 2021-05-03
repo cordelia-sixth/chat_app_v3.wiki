@@ -61,9 +61,15 @@ end
 ```
 
 # Viewを作成
-app/views/rooms/index.html.erb
-app/views/rooms/show.html.erb
-app/views/messages/_message.html.erb
+* app/views/rooms/index.html.erb
+* app/views/rooms/show.html.erb
+* app/views/messages/_message.html.erb
+
+# ActionCableを使う
+Channelを作成
+クライアント処理側からサーバー処理側へパラメータを送る
+
+# チャットルームとストリームを紐づける
 
 
 
