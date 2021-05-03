@@ -54,5 +54,11 @@ class RoomsController < ApplicationController
 end
 ```
 
+# Viewを作成
+app/views/rooms/index.html.erb
+app/views/rooms/show.html.erb
+app/views/messages/_message.html.erb
+
+
 
 
